@@ -107,3 +107,5 @@ tmcp.onQuery((query, addItem) => {
 ```
 
 The `tmcp.onQuery()` method allows you to register a callback (one per plugin) that gets called whenever the user updates their query. This will then allow you to react to that query, and dynamically add items to the result with the provided callback. The first argument (`query`) is a string containing whatever the user currently has typed in. The second argument (`addItem`) is a special function that allows you to add a volatile item to the search results. Items added this way will be removed whenever the user updates their search query.
+
+### What else can I do?
