@@ -62,34 +62,7 @@ tmcp.addItem({
 });
 ```
 
-This defines a static search result to be added to TMCP. The interface for these options is as follows:
-
-```typescript
-interface PaletteItem {
-  // What shows up in the search results
-  text: string;
-
-  // What happens when the user hits enter on this result
-  action?: () => any;
-
-  // When true, will prevent the window from hiding while
-  // the user is viewing this item's display
-  keepOpen?: boolean;
-
-  // Absolute path to an icon to display next to the item
-  // (If omitted, the plugin icon will be used)
-  icon?: string;
-
-  // When provided, will show addditional information in
-  // a panel on the right side of the window
-  display?: {
-    type: 'markdown' | 'html';
-    content: string;
-  };
-}
-```
-
-The `tmcp.addSetting()` method is good for adding static information, tools, and anything else that wouldn't change later on.
+This defines a static search result to be added to TMCP, and is good method for adding static information, tools, and anything else that won't change later on.
 
 ### Displaying dynamic results
 
