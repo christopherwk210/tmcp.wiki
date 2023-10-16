@@ -138,3 +138,23 @@ tmcp.onQuery((query, addItem) => {
   }
 });
 ```
+
+### `tmcp.onDisplay(handler)`
+
+Sets the display handler for this plugin. Allows you to react to a result from your plugin being displayed. The `handler` argument should be a function that takes no arguments.
+
+Example:
+
+```javascript
+tmcp.onDisplay(() =>{
+  console.log('Something from my plugin is being shown');
+});
+```
+
+### `__dirname`
+
+This global variable is a string that contains the absolute path to the folder containing the script file it's being called from.
+
+### `__filename`
+
+This global variable is a string that contains the absolute path to the script file it's being called from.
