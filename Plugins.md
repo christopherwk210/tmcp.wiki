@@ -44,3 +44,47 @@ Your icon will appear next to your plugin in the settings page, and will be the 
 You'll want to have the [dev tools open](https://github.com/christopherwk210/tmcp/wiki#how-do-i-open-the-dev-tools) in order to effectively develop your plugin.
 
 If you want to have TMCP recognize changes to your plugin without having to restart, you can click on "Reload TMCP" in the "Extras" section of the settings page.
+
+### Adding an item to search for
+
+To add a new item that can show up in the results of TMCP's search, you can use `tmcp.addItem()` like so:
+
+```js
+tmcp.addItem({
+  text: 'Search result',
+  action: () => {
+    console.log('You hit enter on me!')
+  },
+  display: {
+    type: 'markdown',
+    content: 'Hey there! *Thanks* for searching!'
+  }
+});
+```
+
+This defines a static search result to be added to TMCP. The interface for these options is as follows:
+
+```typescript
+interface PaletteItem {
+  // What shows up in the search results
+  text: string;
+
+  // What happens when the user hits enter on this result
+  action?: () => any;
+
+  // When true, will prevent the window from hiding while
+  // the user is viewing this item's display
+  keepOpen?: boolean;
+
+  // Absolute path to an icon to display next to the item
+  // (If omitted, the plugin icon will be used)
+  icon?: string;
+
+  // When provided, will show addditional information in
+  // a panel on the right side of the window
+  display?: {
+    type: 'markdown' | 'html';
+    content: string;
+  };
+}
+```
