@@ -20,3 +20,28 @@ const remote = require('@electron/remote');
 const path = remote.require('path');
 const somePackage = remote.require(path.join(__dirname, 'node_modules', 'package_name'));
 ```
+
+### How do I make a custom interface for a result display?
+
+When setting the display type to `html` you can include any arbitrary HTML you'd like. It is also possible to create an HTML file in your plugin folder and load that for use:
+
+```javascript
+// Require packages
+const remote = require('@electron/remote');
+const fsp = remote.require('fs/promises');
+const path = remote.require('path');
+
+// Read a custom HTML file
+const htmlPath = path.join(__dirname, 'custom-display.html');
+const htmlContents = await fsp.readFile(htmlPath, 'utf-8');
+
+tmcp.addItem({
+  text: 'Custom item',
+  action: () => {},
+  display: {
+    type: 'html',
+    content: htmlContents // Use the HTML content
+  },
+  keepOpen: true
+});
+```
