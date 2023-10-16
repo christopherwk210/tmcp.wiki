@@ -1,6 +1,6 @@
 Welcome to the TMCP wiki!
 
-See sidebar for more pages.
+See the sidebar for more pages.
 
 ## FAQ
 
@@ -11,3 +11,9 @@ When the program first launches, it doesn't show a window by default. It lives i
 #### How do I open the dev tools?
 
 Open the settings, either by right clicking the tray icon and clicking "Settings" or by searching for "TMCP Settings" in the program, and scroll all the way down to the "Extras" section. Then click on the "Dev tools" button.
+
+## Tech
+
+* [Vue 3](https://vuejs.org/)
+* [Electron](https://www.electronjs.org/)
+* [Marked](https://github.com/markedjs/marked)
