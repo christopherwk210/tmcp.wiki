@@ -20,4 +20,6 @@ If it's possible with web technologies or Node.js, then probably. Whether or not
 
 * [Vue 3](https://vuejs.org/)
 * [Electron](https://www.electronjs.org/)
+* [Electron Settings](https://github.com/nathanbuchar/electron-settings)
+* [Node.js](https://nodejs.org/en)
 * [Marked](https://github.com/markedjs/marked)
