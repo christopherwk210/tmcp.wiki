@@ -12,6 +12,10 @@ When the program first launches, it doesn't show a window by default. It lives i
 
 Open the settings, either by right clicking the tray icon and clicking "Settings" or by searching for "TMCP Settings" in the program, and scroll all the way down to the "Extras" section. Then click on the "Dev tools" button.
 
+#### Is it possible to make a plugin that does X?
+
+If it's possible with web technologies or Node.js, then probably. Whether or not it can work will in TMCP might be a different matter.
+
 ## Tech
 
 * [Vue 3](https://vuejs.org/)
