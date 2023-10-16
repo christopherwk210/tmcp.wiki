@@ -109,3 +109,15 @@ tmcp.onResult(result => {
   }
 });
 ```
+
+### `tmcp.onShow(handler)`
+
+Sets the show handler for this plugin. This allows you to execute a callback function (`handler`) whenever the window is shown. The `handler` argument should be a function that has no arguments.
+
+Example:
+
+```javascript
+tmcp.onShow(() => {
+  console.log('The window has just appeared');
+});
+```
