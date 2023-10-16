@@ -45,3 +45,7 @@ tmcp.addItem({
   keepOpen: true
 });
 ```
+
+### How do I extend the functionality of TMCP itself?
+
+Plugins allow any arbitrary code, so some advanced things may be possible by interacting directly with the DOM. If you have features in mind for TMCP you can always open a pull request, however.
