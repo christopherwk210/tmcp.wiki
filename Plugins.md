@@ -88,3 +88,22 @@ interface PaletteItem {
   };
 }
 ```
+
+The `tmcp.addSetting()` method is good for adding static information, tools, and anything else that wouldn't change later on.
+
+### Displaying dynamic results
+
+If you want to have dynamic search results in your plugin, you'll need to use the `tmcp.onQuery()` method:
+
+```javascript
+tmcp.onQuery((query, addItem) => {
+  if (query.includes('hello')) {
+    addItem({
+      text: 'Hello World',
+      action: () => console.log('Hello World!')
+    });
+  }
+});
+```
+
+The `tmcp.onQuery()` method allows you to register a callback (one per plugin) that gets called whenever the user updates their query. This will then allow you to react to that query, and dynamically add items to the result with the provided callback. The first argument (`query`) is a string containing whatever the user currently has typed in. The second argument (`addItem`) is a special function that allows you to add a volatile item to the search results. Items added this way will be removed whenever the user updates their search query.
