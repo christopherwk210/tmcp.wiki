@@ -27,6 +27,8 @@ Adds a static search result to TMCP. The interface for the `itemOptions` object 
 }
 ```
 
+This function doesn't return anything.
+
 ### `tmcp.addSetting(settingOptions)`
 
 Adds an item to the settings section for this plugin. Can be used to add user toggleable settings to your plugin. The interface for the `settingsOptions` object is as follows:
@@ -57,4 +59,21 @@ Adds an item to the settings section for this plugin. Can be used to add user to
   min?: number;
   max?: number;
 }
+```
+
+This function returns a function that can be used to get or update the value the setting. Here's an example:
+```javascript
+const shouldDoThing = tmcp.addSetting({
+  text: 'Do the thing?',
+  type: 'boolean',
+  value: false
+});
+
+// Somewhere else...
+
+if (shouldDoThing()) {
+  // Do the thing!
+}
+
+shouldDoThing(true); // Set the value to true
 ```
