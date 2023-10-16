@@ -19,7 +19,7 @@ plugins
 
 TMCP will automatically detect plugins placed here whenever it loads.
 
-## How to make plugins
+## Getting started with making a plugin
 
 Every plugin must have a `config.json` file and at least one JS file. Your config file should look like this:
 
@@ -36,3 +36,11 @@ Every plugin must have a `config.json` file and at least one JS file. Your confi
   ]
 }
 ```
+
+Every plugin requires a `name`, a `description`, and at least one JS file in the `scripts` array. The `styles` array and `icon` are optional.
+
+Your icon will appear next to your plugin in the settings page, and will be the default icon that appears next to search results that your plugin has provided. No matter what size the image is, it will only ever be displayed at 16x16, so no need to make one that is overly detailed.
+
+You'll want to have the [dev tools open](https://github.com/christopherwk210/tmcp/wiki#how-do-i-open-the-dev-tools) in order to effectively develop your plugin.
+
+If you want to have TMCP recognize changes to your plugin without having to restart, you can click on "Reload TMCP" in the "Extras" section of the settings page.
