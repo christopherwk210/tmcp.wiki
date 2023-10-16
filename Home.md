@@ -1,6 +1,8 @@
 Welcome to the TMCP wiki!
 
-See the sidebar for more pages.
+For info about plugins, [click here](https://github.com/christopherwk210/tmcp/wiki/Plugins).
+
+For info about themes, [click here](https://github.com/christopherwk210/tmcp/wiki/Themes).
 
 ## FAQ
 
