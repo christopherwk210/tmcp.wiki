@@ -93,3 +93,19 @@ Adds a button to the settings section for this plugin. Can be used to add user t
   action: () => void;
 }
 ```
+
+### `tmcp.onResult(handler)`
+
+Sets the result handler for this plugin. This allows you to filter search results from your plugin before they get added to the results list for the user. The `handler` argument should be a function that accepts one argument, and return a boolean value. If true is returned, the item will appear in the result, and it will be hidden if false is returned. The argument passed to the `handler` function will be the item as defined by a previous `addItem` call.
+
+Example:
+
+```javascript
+tmcp.onResult(result => {
+  if (result.text === 'This item should never appear') {
+    return false
+  } else {
+    return true;
+  }
+});
+```
