@@ -18,3 +18,21 @@ plugins
 ```
 
 TMCP will automatically detect plugins placed here whenever it loads.
+
+## How to make plugins
+
+Every plugin must have a `config.json` file and at least one JS file. Your config file should look like this:
+
+```json
+{
+  "name": "My Plugin",
+  "description": "This plugin is really great because I said so.",
+  "icon": "./my-plugin-icon.png",
+  "scripts": [
+    "my-plugin-script.js"
+  ],
+  "styles": [
+    "my-plugin-styles.css"
+  ]
+}
+```
