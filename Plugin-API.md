@@ -121,3 +121,20 @@ tmcp.onShow(() => {
   console.log('The window has just appeared');
 });
 ```
+
+### `tmcp.onQuery(handler)`
+
+Sets the query handler for this plugin. Allows you to dynamically react to the user typing their query and add temporary results. The `handler` argument should be a callback that accepts two arguments. The first argument (`query`) is a string representing what the user currently has typed. The second argument (`addItem`) is a function that can add a dynamic result.
+
+Example:
+
+```javascript
+tmcp.onQuery((query, addItem) => {
+  if (query.includes('hello')) {
+    addItem({
+      text: 'Hello World',
+      action: () => console.log('Hello World!')
+    });
+  }
+});
+```
